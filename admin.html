@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Owner Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-box" id="loginBox">
+    <h2>Owner Login</h2>
+
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+
+    <p id="loginMessage"></p>
+</div>
+
+<div class="admin" id="dashboard" style="display:none;">
+
+    <h1>Owner Dashboard</h1>
+    <p>Manage your clothing products</p>
+
+    <form id="productForm">
+        <label>Choose Product Category</label>
+
+<select id="productCategory" required>
+    <option value="">Select Category</option>
+    <option value="Shirts">Shirts</option>
+    <option value="T-Shirts">T-Shirts</option>
+    <option value="Jeans">Jeans</option>
+</select>
+
+        <input type="text" id="productId"
+        placeholder="Product ID (MS101)" required>
+
+        <input type="text" id="productName"
+        placeholder="Product Name" required>
+
+        <input type="number" id="productPrice"
+        placeholder="Selling Price ₹" required>
+
+        <input type="text" id="productDescription"
+        placeholder="Product Description">
+
+        <label>Product Photo:</label>
+        <input type="file" id="productImage"
+        accept="image/*" required>
+
+        <button type="submit">Add Product</button>
+
+    </form>
+
+    <button onclick="logout()">Logout</button>
+    <h2>Manage Uploaded Products</h2>
+
+<div id="productList"></div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>
